@@ -1,9 +1,9 @@
 # GovOS — A Família de Protocolos do Estado como Plataforma
 
-> **Status:** Visão de expansão — documento derivado de brainstorm.
-> O **UHP (Saúde)** é o **Módulo 1 de Implantação** (em desenvolvimento documental, foco do piloto com o Dr. Aoki). **UGP**, **UWP** e **UEP** são **Expansões Planejadas**, registradas aqui como sementes arquitetônicas.
+> **Status:** Visão de expansão.
+> O **UHP (Saúde)** é o **Módulo 1 de Implantação** (em desenvolvimento documental). **UGP**, **UWP** e **UEP** são **Expansões Planejadas**, registradas aqui como sementes arquitetônicas.
 >
-> Fonte primária desta síntese: brainstorm registrado em [`docs/meets/transcripts/gemini-12.07-gov.md`](../meets/transcripts/gemini-12.07-gov.md). Conforme [Princípios P2](../principios.md) (Escrever para Cientistas), os números e mecanismos descritos são **hipóteses de projeto**, não resultados medidos; mecanismos que dependem de bases de terceiros (CadÚnico, eSocial, INEP, Open Finance) são **pontos a confirmar**.
+> Conforme [Princípios P2](../principios.md) (Escrever para Cientistas), os números e mecanismos descritos são **hipóteses de projeto**, não resultados medidos; mecanismos que dependem de bases de terceiros (CadÚnico, eSocial, INEP, Open Finance) são **pontos a confirmar**.
 
 ---
 
@@ -11,7 +11,7 @@
 
 O **GovOS** não é um produto nem um novo protocolo monolítico: é o **guarda-chuva conceitual** que reconhece que saúde, assistência social e educação são engrenagens do **mesmo cidadão**. Quando um protocolo de saúde tenta resolver fome (a "feira"), evasão escolar ou perda de renda, ele extravasa as fronteiras do domínio da saúde. A resposta arquitetônica é **não inchar o UHP**, e sim criar **protocolos irmãos** que seguem a mesma ideia, sobre a **mesma infraestrutura de confiança**.
 
-> Origem do nome: na conversa-fonte, a transição "Saúde → Estado como Plataforma" foi apelidada de **GovOS** ("Sistema Operacional de um País"). Aqui o tratamos como o **eixo de governança/expansão** do ecossistema [Open USP](https://github.com/LucasArgate/open-usp), não como substituto do USP/UDP.
+> Origem do nome: a transição "Saúde → Estado como Plataforma" é apelidada de **GovOS** ("Sistema Operacional de um País"). Aqui o tratamos como o **eixo de governança/expansão** do ecossistema [Open USP](https://github.com/LucasArgate/open-usp), não como substituto do USP/UDP.
 
 ```text
                  GovOS  (Estado como Plataforma — visão)
@@ -63,7 +63,7 @@ As **cinco Leis Imutáveis** (L1–L5) do UHP são **herdadas e generalizadas** 
 
 ## 4. A simbiose (exemplo de orquestração)
 
-Cenário registrado na fonte — a máquina não espera a tragédia (números e gatilhos são **hipóteses ilustrativas**):
+Cenário ilustrativo — a máquina não espera a tragédia (números e gatilhos são **hipóteses ilustrativas**):
 
 ```mermaid
 sequenceDiagram
@@ -134,7 +134,6 @@ git push -u origin main
 
 ## 8. Referências
 
-- Brainstorm-fonte: [`docs/meets/transcripts/gemini-12.07-gov.md`](../meets/transcripts/gemini-12.07-gov.md)
 - [Princípios](../principios.md) (P2 fidelidade, P5 transparência determinística, P6 axiomas, P7 identidade linguística)
 - [Leis Imutáveis](../protocolos/leis-imutaveis.md)
 - [Protocolos UHP/UDP/USP](../protocolos/README.md) · [Mapa de Sistemas](../mapa-de-sistemas.md)

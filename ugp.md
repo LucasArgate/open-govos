@@ -1,6 +1,6 @@
 # UGP — Universal Governance Protocol
 
-> **Status:** Expansão Planejada (visão). Síntese do brainstorm [`gemini-12.07-gov.md`](../meets/transcripts/gemini-12.07-gov.md).
+> **Status:** Expansão Planejada (visão).
 > Documento de visão, não especificação fechada. Mecanismos e gatilhos são **hipóteses de projeto** ([Princípio P2](../principios.md)); integrações a bases do Estado são **pontos a confirmar**, sujeitos a base legal específica.
 
 **Namespace:** `u.gov` | **Base:** [Open USP](https://github.com/LucasArgate/open-usp) (`u.service`) | **Transporte:** [Open UDP](https://github.com/LucasArgate/open-udp) (`u.delivery`) | **Repo alvo:** [`open-ugp`](../open-ugp/)
@@ -88,7 +88,6 @@ O UGP é o **maestro** que conecta sensores e atuadores dos demais protocolos (v
 
 ## 8. Referências
 
-- Brainstorm-fonte: [`gemini-12.07-gov.md`](../meets/transcripts/gemini-12.07-gov.md)
 - [GovOS](README.md) · [Liquecracia / camada compartilhada](liquecracia.md) · [Leis Imutáveis](../protocolos/leis-imutaveis.md)
 - Constituição Federal de 1988 (direitos sociais, art. 6º).
 - Lei nº 13.709/2018 (LGPD).

@@ -1,6 +1,6 @@
 # UEP — Universal Education Protocol
 
-> **Status:** Expansão Planejada (visão). Síntese do brainstorm [`gemini-12.07-gov.md`](../meets/transcripts/gemini-12.07-gov.md).
+> **Status:** Expansão Planejada (visão).
 > Documento de visão. Mecanismos são **hipóteses de projeto** ([Princípio P2](../principios.md)); biometria, integrações com INEP/MEC e automação pedagógica são **pontos a confirmar**, sensíveis à LGPD e ao ECA.
 
 **Namespace:** `u.education` | **Base:** [Open USP](https://github.com/LucasArgate/open-usp) | **Transporte:** [Open UDP](https://github.com/LucasArgate/open-udp) | **Repo alvo:** [`open-uep`](../open-uep/)
@@ -87,7 +87,6 @@ Queda de nota + faltas não é "preguiça": pode ser **desnutrição, crise dom�
 
 ## 8. Referências
 
-- Brainstorm-fonte: [`gemini-12.07-gov.md`](../meets/transcripts/gemini-12.07-gov.md)
 - [GovOS](README.md) · [Liquecracia / Matriz DSS](liquecracia.md) · [Leis Imutáveis](../protocolos/leis-imutaveis.md)
 - Lei nº 8.069/1990 (ECA) · Lei nº 13.709/2018 (LGPD).
 - [UWP](uwp.md) · [UHP](../protocolos/uhp.md) · [UGP](ugp.md) · [USP](../protocolos/usp.md) · [UDP](../protocolos/udp.md)

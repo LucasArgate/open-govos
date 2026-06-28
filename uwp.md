@@ -1,6 +1,6 @@
 # UWP — Universal Welfare Protocol
 
-> **Status:** Expansão Planejada (visão). Síntese do brainstorm [`gemini-12.07-gov.md`](../meets/transcripts/gemini-12.07-gov.md).
+> **Status:** Expansão Planejada (visão).
 > Documento de visão. Mecanismos são **hipóteses de projeto** ([Princípio P2](../principios.md)); integrações a bases sociais são **pontos a confirmar**, sensíveis à LGPD.
 
 **Namespace:** `u.welfare` | **Base:** [Open USP](https://github.com/LucasArgate/open-usp) | **Transporte:** [Open UDP](https://github.com/LucasArgate/open-udp) | **Repo alvo:** [`open-uwp`](../open-uwp/)
@@ -82,7 +82,6 @@ Ver padrão de [Entidades Acionáveis](liquecracia.md).
 
 ## 8. Referências
 
-- Brainstorm-fonte: [`gemini-12.07-gov.md`](../meets/transcripts/gemini-12.07-gov.md)
 - [GovOS](README.md) · [Liquecracia / Matriz DSS](liquecracia.md) · [Leis Imutáveis](../protocolos/leis-imutaveis.md)
 - [Quem é Zilda Arns](../fonte/arara-zilda/quem-e-zilda%20-%20youtube.md) (fundamento do eixo social)
 - Lei nº 13.709/2018 (LGPD).

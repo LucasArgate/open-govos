@@ -1,6 +1,6 @@
 # Camada de Confiança Compartilhada — Liquecracia, Inviabilidade Cognitiva, Entidades Acionáveis e Matriz DSS
 
-> **Status:** Visão de expansão — síntese de brainstorm ([`gemini-12.07-gov.md`](../meets/transcripts/gemini-12.07-gov.md)).
+> **Status:** Visão de expansão.
 > Esta é a **infraestrutura comum** a todos os protocolos do [GovOS](README.md) (UGP, UHP, UWP, UEP). Conceitos marcados como **hipótese** ou **ponto a confirmar** seguem o [Princípio P2](../principios.md). Mapeamentos a padrões (FHIR `Consent`, gov.br Procuração Eletrônica) são propostos, não normalizados.
 
 ---
@@ -108,7 +108,6 @@ Princípio invariável: **a máquina audita o propósito do Estado sem punir o b
 
 ## 7. Referências
 
-- Brainstorm-fonte: [`gemini-12.07-gov.md`](../meets/transcripts/gemini-12.07-gov.md)
 - [GovOS — família de protocolos](README.md) · [Leis Imutáveis](../protocolos/leis-imutaveis.md)
 - [Princípios](../principios.md) — P4 (soberania/sigilo), P5 (transparência determinística)
 - W3C. WebAuthn Level 2 (FIDO2). <https://www.w3.org/TR/webauthn-2/>
