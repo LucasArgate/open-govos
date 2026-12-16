@@ -129,6 +129,7 @@ git push -u origin main
 | [ugp.md](ugp.md) | Universal Governance Protocol — a Constituição como código |
 | [uwp.md](uwp.md) | Universal Welfare Protocol — assistência social / vulnerabilidade |
 | [uep.md](uep.md) | Universal Education Protocol — engenharia cognitiva |
+| [evidencias/README.md](evidencias/README.md) | Evidências, referências e alinhamentos institucionais (Níveis A–D, começando por EV-001 G20 Miami 2026) |
 
 ---
 
