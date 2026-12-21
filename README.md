@@ -139,6 +139,7 @@ git push -u origin main
 - [Leis Imutáveis](../protocolos/leis-imutaveis.md)
 - [Protocolos UHP/UDP/USP](../protocolos/README.md) · [Mapa de Sistemas](../mapa-de-sistemas.md)
 - Ecossistema aberto: [open-usp](https://github.com/LucasArgate/open-usp) · [open-udp](https://github.com/LucasArgate/open-udp) · [open-uhp](../open-uhp/README.md)
+- Artigo técnico: [GovOS: por que o Estado como Plataforma precisa de protocolos abertos](https://actiondev.com.br/blog/govos-estado-como-plataforma-protocolos-abertos) ([ActionDev Blog](https://actiondev.com.br/blog))
 - Weiser, M. "The Computer for the 21st Century." *Scientific American*, 1991 (computação ubíqua).
 
 ---
